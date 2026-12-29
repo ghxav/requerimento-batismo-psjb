@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Declaração e autorização de batismo responsável ausente — Paróquia São João Bosco de Cajazeirass - PB.">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Declaração / Autorização de Batismo</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <main class="app-shell">
+    <header class="page-intro">
+      <h1>Declaração / Autorização de Batismo</h1>
+      <p>Preencha os campos indicados. Depois, clique em <strong>Imprimir / Salvar em PDF</strong>.</p>
+    </header>
+
+    <nav class="toolbar" aria-label="Ações do formulário">
+      <span class="privacy-note">Seus dados não serão enviados nem gravados por esta página.</span>
+      <button class="btn btn-primary" id="printButton" type="button">Imprimir / Salvar em PDF</button>
+      <button class="btn btn-secondary" id="clearButton" type="button">Limpar campos</button>
+    </nav>
+
+    <form id="batismoForm" autocomplete="off" spellcheck="false">
+      <article class="paper" aria-label="Documento A4">
+        <header class="institution-header">
+          <img src="assets/brasao.png" class="coat-of-arms" viewBox="0 0 100 116" role="img">
+          
+          <div class="institution-text">
+            <p class="diocese">DIOCESE DE CAJAZEIRAS - PARAÍBA</p>
+            <p class="parish">MDC - Paróquia São João Bosco</p>
+            <p class="cnpj">CNPJ nº 04.886.413/0039-49</p>
+          </div>
+        </header>
+
+        <h2 class="document-title">DECLARAÇÃO / AUTORIZAÇÃO</h2>
+
+        <section class="identity-block" aria-labelledby="batizando-heading">
+          <h3 class="vertical-label" id="batizando-heading">BATIZANDO</h3>
+          <div class="identity-fields">
+            <label class="field-cell full">
+              <span>NOME</span>
+              <input id="nomeBatizando" name="nomeBatizando" type="text" maxlength="110" autocomplete="off" aria-label="Nome do batizando">
+            </label>
+            <div class="field-row">
+              <label class="field-cell">
+                <span>DATA DE NASCIMENTO</span>
+                <input id="nascimentoBatizando" name="nascimentoBatizando" type="text" inputmode="numeric" maxlength="10" placeholder="DD/MM/AAAA" data-mask="date" autocomplete="off">
+              </label>
+              <label class="field-cell cpf-cell">
+                <span>CPF</span>
+                <input id="cpfBatizando" name="cpfBatizando" type="text" inputmode="numeric" maxlength="14" placeholder="000.000.000-00" data-mask="cpf" autocomplete="off">
+              </label>
+            </div>
+            <label class="field-cell full">
+              <span>MÃE</span>
+              <input id="maeBatizando" name="maeBatizando" type="text" maxlength="110" autocomplete="off">
+            </label>
+            <label class="field-cell full">
+              <span>PAI</span>
+              <input id="paiBatizando" name="paiBatizando" type="text" maxlength="110" autocomplete="off">
+            </label>
+          </div>
+        </section>
+
+        <section class="identity-block" aria-labelledby="responsavel-heading">
+          <h3 class="vertical-label" id="responsavel-heading">RESPONSÁVEL LEGAL</h3>
+          <div class="identity-fields">
+            <label class="field-cell full">
+              <span>NOME</span>
+              <input id="nomeResponsavel" name="nomeResponsavel" type="text" maxlength="110" autocomplete="off" aria-label="Nome do responsável legal">
+            </label>
+            <div class="field-row">
+              <label class="field-cell">
+                <span>DATA DE NASCIMENTO</span>
+                <input id="nascimentoResponsavel" name="nascimentoResponsavel" type="text" inputmode="numeric" maxlength="10" placeholder="DD/MM/AAAA" data-mask="date" autocomplete="off">
+              </label>
+              <label class="field-cell cpf-cell">
+                <span>CPF</span>
+                <input id="cpfResponsavel" name="cpfResponsavel" type="text" inputmode="numeric" maxlength="14" placeholder="000.000.000-00" data-mask="cpf" autocomplete="off">
+              </label>
+            </div>
+            <label class="field-cell full">
+              <span>MÃE</span>
+              <input id="maeResponsavel" name="maeResponsavel" type="text" maxlength="110" autocomplete="off">
+            </label>
+            <label class="field-cell full">
+              <span>PAI</span>
+              <input id="paiResponsavel" name="paiResponsavel" type="text" maxlength="110" autocomplete="off">
+            </label>
+          </div>
+        </section>
+
+        <section class="declaration-text">
+          <p>Como responsável legal, abaixo assinado, pelo menor supracitado, <strong>DECLARO</strong> que por motivos pessoais e de força maior não poderei estar presente na realização do Sacramento do Batismo do(a) meu(minha) filho(a), por isso <strong>AUTORIZO</strong> o(a) pai(mãe) acompanhar e consumar o Sacramento Batismal ao menor acima identificado nesta Paróquia.</p>
+          <p><strong>DECLARO</strong> ainda ser conhecedor das sanções civis, administrativas e criminais a que estarei sujeito, caso o quanto aqui declarei não porte estritamente a verdade, estando ciente de que declaração falsa pode implicar na sanção penal prevista no art. 299 do Código Penal, in verbis:</p>
+          <blockquote>“Art. 299 – Omitir, em documento público ou particular, declaração que nele deveria constar, ou nele inserir ou fazer inserir declaração falsa ou diversa da que devia ser escrita, com o fim de prejudicar direito, criar obrigação ou alterar a verdade sobre o fato juridicamente relevante.<br><br>Pena: reclusão de 1 (um) a 5 (cinco) anos e multa, se o documento é público e reclusão de 1 (um) a 3 (três) anos, se o documento é particular.”</blockquote>
+        </section>
+
+        <section class="closing-fields">
+          <div class="city-date-row">
+            <label class="signature-place">
+              <input id="cidadeUf" name="cidadeUf" type="text" maxlength="60" autocomplete="off" aria-label="Cidade e estado">
+              <span>Cidade/UF</span>
+            </label>
+            <label class="date-place">
+              <input id="dataDeclaracao" name="dataDeclaracao" type="text" inputmode="numeric" maxlength="10" placeholder="DD/MM/AAAA" data-mask="date" autocomplete="off" aria-label="Data da declaração">
+              <span>Data</span>
+            </label>
+          </div>
+          <div class="signature-container">
+            <canvas id="signature-pad"></canvas>
+            <label class="signature-canvas">Responsável Legal (Declarante)</label>
+            <div class="signature-actions">
+              <button class="btn btn-secondary" type="button" id="clear-btn">Limpar</button>
+            </div>
+          </div>
+        </section>
+
+        <footer class="document-footer">
+          <p>Praça Camilo de Holanda, S/N, Centro, Cajazeiras – PB, CEP 58.900-000</p>
+          <p>E-mail: paroquiasjbosco@yahoo.com.br <span class="separator">|||</span> WhatsApp: 83 3531-3225</p>
+        </footer>
+      </article>
+    </form>
+
+    <footer class="screen-footer">Documento preparado para preenchimento digital.</footer>
+  </main>
+</body>
+</html>

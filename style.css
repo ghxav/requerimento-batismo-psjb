@@ -1,0 +1,167 @@
+/* 
+   1. CONFIGURAÇÕES GERAIS DA PÁGINA
+    */
+:root {
+  --ink: #171717;
+  --line: #202020;
+  --field-bg: #eeeeee;
+  --accent: #245b3a;
+  --page-width: 210mm;
+}
+
+* { box-sizing: border-box; }
+html { background: #fafafa; }
+body {
+  margin: 0;
+  color: var(--ink);
+  font-family: Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.app-shell { padding: 24px 14px 36px; }
+.page-intro, .toolbar, .screen-footer {
+  width: min(100%, 900px);
+  margin-inline: auto;
+}
+.page-intro { text-align: center; margin-bottom: 16px; }
+.page-intro h1 { margin: 0 0 8px; font-size: 1.45rem; }
+.page-intro p { margin: 0; color: #4b5563; line-height: 1.5; }
+.toolbar { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 10px; margin-bottom: 20px; }
+.btn { border: 0; border-radius: 7px; padding: 11px 16px; font: 600 14px Arial, sans-serif; cursor: pointer; }
+.btn-primary { background: #245b3a; color: white; }
+.btn-secondary { background: white; color: #222; border: 1px solid #cbd0d5; }
+.privacy-note { flex-basis: 100%; text-align: center; color: #59636e; font-size: 12px; }
+
+/* 
+   2. FOLHA A4 E CABEÇALHO INSTITUCIONAL
+    */
+.paper {
+  background: #fff;
+  background-image: linear-gradient(rgba(255,255,255,0.7)), url(assets/brasao.png);
+  background-size: contain;
+  background-position: center;
+  background-attachment: scroll;
+  background-repeat: no-repeat;
+  width: min(100%, var(--page-width));
+  min-height: 297mm;
+  margin: 0 auto;
+  padding: 7mm 10mm 6mm;
+  box-shadow: 0 3px 18px #17212b24;
+  display: flex;
+  flex-direction: column;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.institution-header {
+  min-height: 39mm;
+  display: flex;
+  align-items: center;
+  gap: 5mm;
+  padding: 2mm 4mm;
+  border: 1px solid #263d2d;
+  border-radius: 6mm;
+  background: linear-gradient(90deg, #f4f1e9 0%, #4daa72 38%, #245b3a 100%) center top / 100% 50% no-repeat,
+  linear-gradient(90deg, #f4f1e9 0%, #c0402f 38%, #68150A 100%) center bottom / 100% 50% no-repeat;
+}
+.coat-of-arms { width: 26mm; height: 32mm; flex: 0 0 auto; }
+.institution-text { flex: 1; text-align: center; line-height: 1.1; }
+.institution-text p { margin: 1.2mm 0; }
+.diocese { font-size: 20pt; font-weight: 800; letter-spacing: .3px; -webkit-text-stroke: 0.4px white; }
+.parish { font-size: 22pt; font-weight: 800; -webkit-text-stroke: 0.4px white; }
+.cnpj { font-size: 16pt; font-weight: 800; -webkit-text-stroke: 0.4px white; }
+.document-title { margin: 7mm 0 6mm; text-align: center; font: 600 15pt Arial, Helvetica, sans-serif; }
+
+/* 
+   3. QUADROS DE IDENTIFICAÇÃO
+    */
+.identity-block { display: grid; grid-template-columns: 8mm 1fr; margin-bottom: 3mm; border: 1px solid var(--line); }
+.vertical-label {
+  margin: 0; padding: 2mm 1mm; display: flex; align-items: center; justify-content: center;
+  background: #111; color: white; writing-mode: vertical-rl; transform: rotate(180deg);
+  text-align: center; font-size: 8pt; font-weight: 700; letter-spacing: .5px;
+}
+.identity-fields { min-width: 0; }
+.field-cell { display: flex; flex-direction: column; min-width: 0; background: var(--field-bg); }
+.field-cell + .field-cell, .field-row, .field-row + .field-cell { border-top: 1px solid var(--line); }
+.field-cell span { padding: 1mm 2mm 0; font-size: 7pt; line-height: 1.15; }
+.field-cell input {
+  width: 100%; min-width: 0; height: 8mm; padding: 1mm 2mm 1.5mm;
+  border: 0; outline: 0; background: transparent; color: #111;
+  font: 10.5pt Arial, Helvetica, sans-serif;
+}
+.field-cell input:focus { background: #ffffff; box-shadow: inset 0 0 0 1px #245b3a; }
+.field-row { display: grid; grid-template-columns: 1fr 28%; }
+.field-row .field-cell + .field-cell { border-left: 1px solid var(--line); }
+.field-row .field-cell { border-top: 0; }
+.field-cell input::placeholder { color: #9a9a9a; opacity: 1; font-size: 8pt; }
+
+/* 
+   4. TEXTO DA DECLARAÇÃO
+    */
+.declaration-text { margin-top: 2mm; font: 9.5pt/1.45 Arial, Helvetica, sans-serif; text-align: justify; }
+.declaration-text p { margin: 0 0 3.5mm; }
+.declaration-text blockquote {
+  width: 76%; margin: 1mm 0 1mm auto; padding: 0;
+  font: italic 8pt/1.35 Arial, Helvetica, sans-serif;
+  text-align: justify;
+}
+
+/* 
+   5. CIDADE, DATA, ASSINATURA E RODAPÉ
+    */
+.closing-fields { margin-top: auto; padding-top: 2mm; }
+.city-date-row { display: grid; grid-template-columns: 56% 42%; gap: 3mm; align-items: end; }
+.city-date-row label { display: flex; flex-direction: column; }
+.city-date-row input {
+  height: 8mm; border: 0; border-bottom: 1px solid #222; border-radius: 0;
+  background: var(--field-bg); padding: 1mm 2mm; font: 10pt Arial, sans-serif; outline: 0;
+}
+.city-date-row input:focus { background: #ffffff; box-shadow: inset 0 0 0 1px #245b3a; }
+.city-date-row span { padding-top: 1mm; font: 8.5pt Arial, Helvetica, sans-serif; }
+.document-footer { margin-top: 5mm; border-top: 1px solid #222; padding-top: 2mm; text-align: center; font: 7.5pt/1.35 Arial, Helvetica, sans-serif; }
+.document-footer p { margin: 0; }
+.screen-footer { text-align: center; margin-top: 16px; color: #66717c; font-size: 12px; }
+.signature-container { display: flex; flex-direction: column; max-width: 400px; font-family: sans-serif; gap: 8px; }
+#signature-pad { border: 1px solid #999; background-color: #fafafa; width: 180%; height: 80px; cursor: crosshair; touch-action: none; margin: 10px 0mm 0mm 0mm; padding-bottom: 0mm; }
+.signature-actions { display: flex; gap: 10px; padding-top: 0mm; }
+#clear-btn {padding: 8px 12px; font-size: 10px; display: flex;}
+.signature-canvas { width: 72%; margin: auto 50%;text-align: center; padding-top: 0mm; font: 10pt Arial, Helvetica, sans-serif; }
+
+
+/* 
+   6. RESPONSIVIDADE PARA CELULARES
+    */
+@media screen and (max-width: 620px) {
+  .app-shell { padding: 12px 6px 24px; }
+  .page-intro h1 { font-size: 1.15rem; }
+  .paper { padding: 4mm 5mm; }
+  .institution-header { gap: 2mm; min-height: 31mm; padding: 1mm 2mm; }
+  .coat-of-arms { width: 16mm; height: 23mm; }
+  .diocese { font-size: 10pt; }
+  .parish { font-size: 11pt; }
+  .cnpj { font-size: 7pt; }
+  .document-title { font-size: 12pt; margin: 4mm 0; }
+  .field-cell input { height: 7mm; font-size: 9pt; }
+  .declaration-text { font-size: 8.2pt; line-height: 1.42; }
+  .declaration-text blockquote { width: 82%; font-size: 7.2pt; }
+  .document-footer { font-size: 6.5pt; }
+}
+
+/* 
+   7. IMPRESSÃO: SOMENTE A FOLHA A4
+    */
+@page { size: A4 portrait; margin: 0; }
+@media print {
+  html, body { width: 210mm; min-height: 297mm; margin: 0; padding: 0; background: #fff; }
+  body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .app-shell { margin: 0; padding: 0; }
+  .page-intro, .toolbar, .screen-footer { display: none !important; }
+  .paper {
+    width: 210mm; height: 297mm; min-height: 297mm; margin: 0; padding: 7mm 10mm 6mm;
+    box-shadow: none; page-break-after: avoid; break-after: avoid;
+  }
+  .field-cell, .city-date-row input { background: #eee !important; }
+  .field-cell input:focus, .city-date-row input:focus { background: transparent; box-shadow: none; }
+  input { color: #000 !important; }
+  #clear-btn { display: none !important }
+  #signature-pad {border: none !important; background: none !important; }
+}
