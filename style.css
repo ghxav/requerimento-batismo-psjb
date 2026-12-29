@@ -67,7 +67,7 @@ body {
 .institution-text p { margin: 1.2mm 0; }
 .diocese { font-size: 20pt; font-weight: 800; letter-spacing: .3px; -webkit-text-stroke: 0.08em white; paint-order: stroke fill; }
 .parish { font-size: 22pt; font-weight: 800; -webkit-text-stroke: 0.08em white; paint-order: stroke fill; }
-.cnpj { font-size: 16pt; font-weight: 800; -webkit-text-stroke: 0.08em white; paint-order: stroke fill;}
+.cnpj { font-size: 16pt; font-weight: 800; -webkit-text-stroke: 0.08em white; paint-order: stroke fill; }
 .document-title { margin: 7mm 0 6mm; text-align: center; font: 600 15pt Arial, Helvetica, sans-serif; }
 
 /* 
